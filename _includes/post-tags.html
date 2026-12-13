@@ -1,0 +1,5 @@
+{%- assign tag_lang = page.lang | default: site.lang | default: "en" -%}
+{%- if tag_lang == "es" -%}{%- assign tag_home = "/es/" | relative_url -%}{%- else -%}{%- assign tag_home = "/" | relative_url -%}{%- endif -%}
+{%- for tag in include.tags %}
+<a class="tag" href="{{ tag_home }}?tag={{ tag | slugify: 'latin' }}">{{ tag }}</a>
+{%- endfor %}

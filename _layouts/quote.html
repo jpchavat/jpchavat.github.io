@@ -43,9 +43,7 @@ layout: default
 
   {% if page.tags.size > 0 %}
   <div class="post-tags" style="margin-top: 2rem;">
-    {% for tag in page.tags %}
-    <span class="tag">{{ tag }}</span>
-    {% endfor %}
+    {% include post-tags.html tags=page.tags %}
   </div>
   {% endif %}
 

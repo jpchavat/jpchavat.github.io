@@ -7,6 +7,8 @@ en:
   switch_lang_label: "Leer en español"
   home_intro: "Welcome to my open notebook. I keep here whatever caught my interest: a paper, a chart, a line from someone else's post, and sometimes I add what I think about it. No ambition to be original or exhaustive; if it turns out useful to someone else, better. Senior Engineer turned Agentic Engineer (that's what they call us now 😉), MSc in Computer Science, plus some Economics on the side."
   home_intro_link: "More about me"
+  filtering_by: "Filtering by"
+  show_all: "Show all"
 
 es:
   articles: "Artículos"
@@ -17,3 +19,5 @@ es:
   switch_lang_label: "Read in English"
   home_intro: "Bienvenidos a mi notebook abierto. Acá guardo lo que me llamó la atención: un paper, un gráfico, un pasaje de un artículo de alguien más, y cada tanto lo que pienso al respecto. No busca ser original ni exhaustivo; lo dejo público por si a alguien más le sirve. Senior Engineer convertido en Agentic Engineer (así nos llaman ahora 😉), MSc en Computer Science, y Economía a medio camino (algún día se dará)."
   home_intro_link: "Más sobre mí"
+  filtering_by: "Filtrando por"
+  show_all: "Ver todos"
