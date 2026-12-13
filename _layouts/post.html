@@ -24,6 +24,19 @@ layout: default
     {% endif %}
   </header>
 
+  {% if page.hero_image %}
+  <figure class="quote-figure">
+    <img src="{{ page.hero_image | relative_url }}"
+         alt="{{ page.hero_image_alt | default: page.title | escape }}"
+         {% if page.hero_image_width %}width="{{ page.hero_image_width }}"{% endif %}
+         {% if page.hero_image_height %}height="{{ page.hero_image_height }}"{% endif %}
+         decoding="async">
+    {% if page.hero_image_caption %}
+    <figcaption>{{ page.hero_image_caption }}</figcaption>
+    {% endif %}
+  </figure>
+  {% endif %}
+
   <hr class="post-header-rule">
 
   <section class="post-content">
