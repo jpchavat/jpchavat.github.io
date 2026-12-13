@@ -2,9 +2,9 @@
 layout: page
 title: Sobre mí
 description: >-
-  13+ años construyendo sistemas backend escalables, hoy construyendo agentes
-  autónomos de IA de punta a punta. MSc en Ciencias de la Computación, tesis
-  premiada, co-fundador de Spectra y Overlap.
+  Programando desde la adolescencia, en la industria desde 2011, los últimos
+  años construyendo sistemas de agentes de IA. Founder Engineer en OurFirm.ai,
+  MSc en Computer Science, estudiando Economía en la UDELAR.
 permalink: /es/about/
 lang: es
 ref: about
@@ -12,56 +12,70 @@ ref: about
 
 <img src="{{ '/assets/avatar.jpg' | relative_url }}" alt="JP Chavat" width="130" height="130" style="border-radius: 50%; float: right; margin: 0 0 1rem 1.5rem; object-fit: cover;">
 
-Hola! Soy JP — senior engineer devenido en agentic engineer, builder y emprendedor. Después de 13+ años construyendo sistemas backend escalables, hoy me enfoco en construir sistemas autónomos de IA que resuelven tareas reales de punta a punta.
+Hola! Soy JP. Programo desde la adolescencia y trabajo en la industria desde 2011, la mayor parte backend, y en los últimos años sobre todo agentes de IA. "Agentic engineer" es la etiqueta que se usa ahora y la uso, aunque el trabajo no cambió tanto: construir sistemas que hagan cosas útiles de forma confiable. Lo que pasa es que una de las piezas del medio es bastante menos predecible que una base de datos.
 
-Tengo una Maestría en Ciencias de la Computación y actualmente estoy cursando la Licenciatura en Economía. Me motiva el desarrollo de PoCs, MVPs y entornos de R&D — siempre aprendiendo. El paso de backend a IA agéntica no fue un pivoteo; fue la evolución natural del mismo instinto: construir sistemas que hagan trabajo útil de forma confiable, a escala.
+Tengo una Maestría en Ciencias de la Computación y estoy cursando Economía en la UDELAR, de a poco y en paralelo. La parte del trabajo que más me gusta es la primera: PoCs, MVPs, entornos de R&D, la etapa en la que todavía nadie sabe si la cosa funciona.
 
 ## Lo que estoy haciendo ahora
 
-**Lead Engineer, Helixia** — Responsable de la arquitectura y desarrollo end-to-end de la plataforma de automatización agéntica de Helixia. Trabajo en integraciones con sistemas de clientes, habilito el despliegue omnicanal de agentes, y construyo herramientas de acceso a datos en tiempo real y configuración intuitiva para que los agentes de IA manejen consultas, cotizaciones y pedidos de forma autónoma.
+**Founder Engineer en OurFirm.ai** (desde marzo de 2026). Una plataforma de IA para litigios, pensada para estudios jurídicos y abogados litigantes: redacción, investigación legal y verificación de citas en casos de alto riesgo. Funciona sobre una arquitectura multi-agente, que es donde se me van los días.
 
-**Independent Contractor, Lemon.io** — Colaboro en sistemas AI de vanguardia a través de una plataforma que selecciona al top 1% de ingenieros — desde diseñar plataformas de agentes conversacionales hasta automatizar workflows a gran escala. Uso OpenAI Agent SDK y LangGraph para orquestar soluciones multi-agente y cloud-native, y arquitecto infraestructura AWS completamente automatizada desde cero.
+## Antes de esto
 
-## Emprendimientos recientes
+**Lead Engineer en Helixia** (2025 a 2026). Arquitectura y desarrollo end-to-end de una plataforma de automatización agéntica. Integraciones con sistemas de clientes, despliegue omnicanal de agentes, acceso a datos en tiempo real y herramientas de configuración, para que los agentes pudieran resolver consultas, cotizaciones y pedidos por su cuenta.
 
-**Spectra** (Co-Fundador, 2024) — Co-fundé un agregador de noticias potenciado por IA que utiliza vector embeddings y LLMs para mejorar la experiencia de lectura. El proyecto recibió un fondo nacional para validación de modelo de negocio.
+**Contractor independiente vía Lemon.io** (2025 a 2026). Sistemas de IA para varios clientes, desde plataformas de agentes conversacionales hasta automatización de workflows a gran escala. Sobre todo OpenAI Agent SDK para orquestación multi-agente, más infraestructura AWS automatizada desde cero.
 
-**Overlap** (Co-Fundador, 2024) — Co-fundé una agencia de software especializada en soluciones experience-first. Arquitectura, diseño y desarrollo de proyectos basados en IA.
+## Dos emprendimientos
 
-## Experiencia anterior
+**Spectra** (co-fundador, 2024). Un agregador de noticias construido sobre vector embeddings y LLMs, con la idea de mejorar la experiencia de lectura. Recibió un fondo nacional para validar el modelo de negocio.
 
-**Senior Backend Engineer, marco** — Diseño del roadmap tecnológico, soluciones backend escalables, mentoría del equipo, y desarrollo de una herramienta de preprocesamiento de documentos con IA. Python, Django, PostgreSQL, DynamoDB, Redis, AWS.
+**Overlap** (co-fundador, 2024). Una agencia de software enfocada en soluciones experience-first. Me ocupé de arquitectura, diseño y desarrollo en los proyectos.
 
-**Full Stack Developer, eXpand** (7+ años) — Módulo core de un sistema de contact center multicanal. Python, Flask, Celery, Redis, MongoDB, TypeScript, Angular.
+Salí de los dos sabiendo más sobre priorizar y decir que no que sobre cualquier tecnología en particular.
 
-**Research Assistant, UDELAR** — Análisis de consumo energético, accesibilidad de transporte público, y asistente docente en escritura científica.
+## Antes
 
-## Mi Toolkit
+**marco** (2022 a 2023). Entré como full stack engineer cuando el equipo técnico todavía se estaba armando y salí como senior backend engineer. Roadmap técnico, diseño de backend escalable, mentoría, y una herramienta de preprocesamiento de documentos con IA. Python, Django, PostgreSQL, DynamoDB, Redis, AWS.
 
-**IA & Agentes:** OpenAI Agent SDK, LangGraph, Claude/Anthropic APIs, vector embeddings, semantic search, orquestación de LLMs
+**eXpand** (2014 a 2022). Siete años y medio en el módulo core de un sistema de contact center multicanal. Python, Flask, Celery, Redis, MongoDB, MySQL, TypeScript, Angular.
+
+**UDELAR** (2020 a 2023). Ayudante de investigación en consumo eléctrico residencial y en accesibilidad del transporte público metropolitano, y ayudante docente en un curso de posgrado sobre metodología de investigación y escritura científica.
+
+**Goescar** (2012 a 2013) y **Cilan** (2011). Seguimiento de flotas por GPS en PHP y PostGIS, y el sistema de control de máquinas expendedoras en Python y Qt. Los primeros trabajos.
+
+## Toolkit
+
+**IA y agentes:** OpenAI Agent SDK, APIs de múltiples proveedores de LLM (Anthropic Claude, OpenAI, Google Gemini, Fireworks AI), vector embeddings, semantic search, orquestación de LLMs
 
 **Backend:** Python, Node.js, Django, Flask, Celery, Redis, PostgreSQL, DynamoDB, MongoDB
 
-**Frontend:** React, Next.js, TypeScript, Angular
+**Frontend:** React, Next.js, TypeScript
 
-**Cloud & Infra:** AWS (certificado), arquitecturas cloud-native, infraestructura automatizada
+**Cloud e infra:** AWS, arquitecturas cloud-native, infraestructura automatizada
 
-**Data Science:** Pandas, Dask, Numpy
+**Datos:** Pandas, Dask, Numpy
 
-## Reconocimientos y publicaciones
+## Estudios y reconocimientos
 
-**MSc en Ciencias de la Computación, PEDECIBA** — 1er Puesto, Mejor Tesis de Maestría otorgado por la Academia Nacional de Ingeniería del Uruguay (ANIU), 2023.
+**MSc en Ciencias de la Computación**, PEDECIBA / UDELAR (2018 a 2022). La tesis obtuvo el 1er puesto en el premio a la Mejor Tesis de la Academia Nacional de Ingeniería del Uruguay (ANIU), 2023.
 
-**Publicaciones:**
+**Licenciatura en Economía**, UDELAR. En curso.
 
-- [ECD-UY, detailed household electricity consumption dataset of Uruguay](https://www.nature.com/articles/s41597-022-01122-x) — Springer Nature, 2022
-- [Nonintrusive energy disaggregation by detecting similarities in consumption patterns](https://doi.org/10.17533/udea.redin.20200370) — REDIN, 2020
-- Más en [Google Scholar](https://scholar.google.com/citations?hl=en&user=6F9N5uIAAAAJ) y [ResearchGate](https://www.researchgate.net/profile/Juan-Chavat)
+Títulos anteriores, también en la UDELAR: Ingeniero en Computación (2015 a 2016) y Analista en Computación (2013).
+
+Otros: Droneguard, finalista en Ideas para Emprender, y Conoce tu Identidad, 2do puesto en un concurso de generación de recursos digitales del Ministerio de Educación y Cultura.
+
+## Publicaciones
+
+- [ECD-UY, detailed household electricity consumption dataset of Uruguay](https://www.nature.com/articles/s41597-022-01122-x), Springer Nature, 2022
+- [Nonintrusive energy disaggregation by detecting similarities in consumption patterns](https://doi.org/10.17533/udea.redin.20200370), REDIN, 2020
+- El resto está en [Google Scholar](https://scholar.google.com/citations?hl=en&user=6F9N5uIAAAAJ) y [ResearchGate](https://www.researchgate.net/profile/Juan-Chavat)
 
 ## Fuera del código
 
-Cuando no estoy construyendo, probablemente me encuentres analizando tendencias económicas, explorando nuevas herramientas tech, o estudiando economía en la UDELAR (previsto 2026). Si te apasiona la IA, la economía, o construir cosas que importen, conectemos!
+Cuando no estoy construyendo, suelo estar leyendo sobre economía, probando alguna herramienta nueva, o metido en alguna materia de la UDELAR. Lo que me llama la atención en el camino termina en el [notebook]({{ '/es/' | relative_url }}).
 
 ## Contacto
 
-hey (at) jpchavat (dot) com — [LinkedIn](https://www.linkedin.com/in/jpchavat/) — [GitHub](https://github.com/jpchavat)
+hey (at) jpchavat (dot) com, [LinkedIn](https://www.linkedin.com/in/jpchavat/), [GitHub](https://github.com/jpchavat)
